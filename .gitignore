@@ -1,0 +1,16 @@
+# API 凭证
+.env
+
+# 本地 config 覆盖（个人调参用，不共享）
+config.local.yaml
+configs/*.local.yaml
+
+# 生成输出
+outputs/
+output/
+refs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
